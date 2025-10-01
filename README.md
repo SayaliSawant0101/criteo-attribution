@@ -1,4 +1,4 @@
-# Criteo Attribution — Consolidated README
+# Criteo Attribution 
 
 > End-to-end project pipeline turning raw Criteo logs into **attribution**, **campaign planning insights**, and **customer segments** that are **BI/activation-ready**.
 
